@@ -6,6 +6,7 @@
 
 - **Макет в Figma:** [ссылка на Figma](https://www.figma.com/design/Gup51ImmOuk3rvdlRwclTr/Converter?node-id=2-4&t=JcJLIswOBtNsnwER-1)
 - **Презентация (Google Диск):** [ссылка на презентацию](https://docs.google.com/presentation/d/1CfO3yR1zS9A7V6DPimXfhOf4NLumdSll/edit?usp=sharing&ouid=115510020634264926970&rtpof=true&sd=true)
+- **Сайт (Vercel):** [Click](https://converter-ten-wine.vercel.app/)
 
 ## Функционал
 
